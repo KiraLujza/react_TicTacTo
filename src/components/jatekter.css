@@ -1,0 +1,13 @@
+.jatekter{
+    display: grid;
+    grid-template-columns: 20vw 20vw 20vw;
+    grid-template-rows: 20vw 20vw 20vw;
+    width: 70vw;
+    margin: auto;
+}
+
+.elem{
+    padding: 5px;
+    font-size:20vw;
+    border: 1px solid black;
+}
